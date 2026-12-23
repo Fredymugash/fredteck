@@ -1,0 +1,41 @@
+name: Build Earning Online KE video
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'video-pipeline/**'
+    branches: [main]
+permissions:
+  contents: read
+  actions: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: video-pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: video-pipeline/requirements.txt
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Install Python packages
+        run: |
+          pip install -r requirements.txt
+          playwright install --with-deps chromium
+      - name: Render narrated 1080p video
+        run: python build.py
+      - name: Upload MP4, thumbnail, captions and manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: earning-online-ke-video
+          path: video-pipeline/output/
+          retention-days: 30
+          if-no-files-found: error
