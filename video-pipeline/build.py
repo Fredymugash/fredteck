@@ -1,4 +1,5 @@
 import asyncio, json, os, re, subprocess, sys
+from datetime import datetime
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 import edge_tts
@@ -208,7 +209,7 @@ async def main():
         meta["description"]=meta["description"].rstrip()+"\n\nCHAPTERS:\n"+"\n".join(chapter_rows)
         (OUT/"youtube_metadata.json").write_text(json.dumps(meta,indent=2,ensure_ascii=False))
         (OUT/"chapters.txt").write_text("\n".join(chapter_rows)+"\n",encoding="utf-8")
-    report=["# Research and verification notes", "", f"Research episode: {CFG.get('topic','')}", "Checked: 23 December 2026", "", "## Platform checks"]
+    report=["# Research and verification notes", "", f"Research episode: {CFG.get('topic','')}", f"Checked: {datetime.now().date().isoformat()}", "", "## Platform checks"]
     for item in CFG["sites"]:
         report.extend([f"### {item['name']}", item.get("tagline",""), item.get("narration",""), "Sources: "+", ".join(item.get("source_urls",[])), "Capture: "+item.get("captured_url","not recorded")])
         if item.get("capture_warning"): report.append("Screenshot note: "+item["capture_warning"])
