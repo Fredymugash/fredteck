@@ -240,7 +240,18 @@ def openai_json(prompt, use_web_search=False):
     require_env("OPENAI_API_KEY")
     body = {"model": MODEL, "input": prompt}
     if use_web_search:
-        body["tools"] = [{"type": "web_search"}]
+        body["tools"] = [{
+            "type": "web_search",
+            "search_context_size": "high",
+            "user_location": {
+                "type": "approximate",
+                "country": "KE",
+                "city": "Nairobi",
+                "region": "Nairobi",
+                "timezone": "Africa/Nairobi",
+            },
+        }]
+        body["tool_choice"] = "required"
     response = requests.post(
         OPENAI_URL,
         headers={"Authorization": f"Bearer {os.environ['OPENAI_API_KEY']}", "Content-Type": "application/json"},
