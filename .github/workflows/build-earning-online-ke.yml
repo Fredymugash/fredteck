@@ -3,7 +3,8 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'video-pipeline/**'
+      - 'video-pipeline/video.json'
+      - 'video-pipeline/research-brief-*.md'
     branches: [main]
 concurrency:
   group: earning-online-ke-${{ github.ref }}
