@@ -128,7 +128,7 @@ async def main():
     concat.write_text("\n".join(lines)+"\n")
     audios=[]
     for _,_,a in manifest: audios += ["-i",str(a)]
-    inputs="".join([f"[{i}:a]" for i in range(len(manifest))])
+    inputs="".join([f"[{i+1}:a]" for i in range(len(manifest))])
     filtergraph=f"{inputs}concat=n={len(manifest)}:v=0:a=1[aout]"
     cmd=["ffmpeg","-y","-f","concat","-safe","0","-i",str(concat),*audios,"-filter_complex",filtergraph,"-map","0:v:0","-map","[aout]","-r",str(CFG.get("fps",30)),"-c:v","libx264","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-movflags","+faststart",str(OUT/"earning-online-ke-2026.mp4")]
     run(cmd)
