@@ -26,7 +26,7 @@ SCOPES = [
     "https://www.googleapis.com/auth/yt-analytics.readonly",
 ]
 OPENAI_URL = "https://api.openai.com/v1/responses"
-MODEL = os.getenv("OPENAI_MODEL", "gpt-6.2-sol")
+MODEL = os.getenv("OPENAI_MODEL", "gpt-6.3-astra")
 MIN_GAP_HOURS = 70
 CHANNEL_URL = "https://www.youtube.com/@workfromhomehiring"
 
