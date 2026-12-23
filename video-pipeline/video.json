@@ -1,6 +1,6 @@
 {
   "channel": "Earning Online KE",
-  "topic": "10 REAL Online Work Platforms in 2026",
+  "topic": "7 Lesser-Known AI Work Platforms & Remote Jobs in Kenya (2026)",
   "resolution": [
     1920,
     1080
@@ -11,32 +11,77 @@
     "en-GB-RyanNeural",
     "en-US-GuyNeural"
   ],
-  "sites": [
+  "slides": [
     {
-      "id": "jwuma",
-      "name": "Jwuma",
-      "url": "https://jwuma.com/work",
-      "fallback_url": "https://jwuma.com/",
-      "tagline": "Paid AI data projects",
+      "title": "7 LESSER-KNOWN AI WORK PLATFORMS",
+      "subtitle": "Fresh Kenya-focused leads checked on 23 December 2026",
       "bullets": [
-        "Transcription, AI-output evaluation and field-capture projects",
-        "Create a contributor profile and complete project qualification",
-        "Rates are shown before acceptance; no deposit is required"
+        "Remote annotation and AI training",
+        "Swahili language and local AI data projects",
+        "What is open, what is only a talent pool, and what to verify"
       ],
-      "narration": "Jwuma pays contributors to prepare the data AI systems learn from. Work is posted as individual projects rather than permanent roles, so the available list can change from week to week. Typical tasks include transcription, AI-output evaluation and field capture. To start, create a contributor profile through the official work page, complete onboarding and then complete the qualification task for a project. Rates are shown before you accept tasks. Payment follows task review and the platform's published payment cycle. Joining is free. Never pay a deposit or a recruiter. Official website: jwuma dot com slash work."
+      "narration": "Welcome to Earning Online KE. This episode looks beyond the familiar online earning websites. We researched lesser-known AI-work platforms and language projects that mention Kenya, Nairobi or Kenyan Swahili. We will separate active role listings from contributor networks, identify opportunities that are on-site rather than remote, and point out platforms that currently have restrictions. All checks in this video were made on the twenty-third of December twenty twenty-six. Listings change quickly, so use the official links and check the live conditions before applying. No platform guarantees acceptance, available tasks or income."
     },
     {
-      "id": "dataforce",
-      "name": "DataForce by TransPerfect",
-      "url": "https://dataforcecommunity.transperfect.com",
-      "fallback_url": "https://www.transperfect.com/dataforce",
-      "tagline": "Data collection and annotation",
+      "title": "WHY WE CHOSE THIS TOPIC",
+      "subtitle": "Audience signals and Kenya labour-market evidence",
       "bullets": [
-        "Image, audio and text annotation, data sourcing and user studies",
-        "Register, choose a project and follow its collection or labelling brief",
-        "The Kenya Starlight offer was project-specific and is now complete"
+        "Work-from-home YouTube topic: about 235K daily views in a tracked sample",
+        "Third-party tracker reports a 328% rise over 29 days",
+        "Kenya's labour report counted 98,309 remote vacancies across two quarters"
       ],
-      "narration": "DataForce by TransPerfect covers data sourcing, image, audio and text annotation, user studies and project roles. Register on the community portal, choose a specific project and follow its recording or labelling instructions. The Starlight project page previously shown in this guide listed Kenya and offered 18 US dollars for 40 accepted short videos, with quality review and project-specific payment conditions. That project is complete, so treat the figure as an example of one project's terms, not a general DataForce rate. Check the live listings before applying. Official website: dataforcecommunity dot transperfect dot com."
+      "narration": "Why this subject? A YouTube topic tracker reported about 235 thousand daily views across 124 videos ranked for work-from-home jobs during the week of December twenty-second, twenty twenty-six. It estimated views on those tracked videos were up 328 percent compared with twenty-nine days earlier. This is a third-party view estimate, not Google's monthly search volume or YouTube's private analytics. Separately, Kenya's official labour-market remote-jobs report counted 98 thousand 309 remote vacancies across its third and fourth quarter datasets for the twenty twenty-five to twenty twenty-six financial year. Those are vacancy records, not proof that every role remains open or is suitable for beginners. Together, these signals support a practical Kenya-first guide to real opportunities and eligibility checks."
+    }
+  ],
+  "sites": [
+    {
+      "id": "datalens",
+      "name": "DataLens Africa",
+      "url": "https://datalens.africa/careers",
+      "fallback_url": "https://datalens.africa/",
+      "tagline": "Remote AI annotation • Kenya listed",
+      "bullets": [
+        "Data Annotation Specialist role: remote and part-time",
+        "The role listing names Kenya among eligible countries",
+        "No rate is published on the careers page"
+      ],
+      "narration": "First is DataLens Africa, a less familiar African-focused AI data platform. Its own careers page lists four roles, and one is a remote, part-time Data Annotation Specialist opportunity. Kenya is explicitly among the countries named for that role, alongside Ethiopia, Ghana, Nigeria and Rwanda. The work involves labelling and categorising datasets used to train AI systems. DataLens also advertises free learning courses in annotation, quality assurance and large-language-model evaluation. Important checks: the page does not publish a rate for the Kenya role, and completing a course is not a promise of paid work. Apply only through the official careers page and confirm the actual task rate, workload, payment method and contract before starting. Official site: data lens dot africa slash careers.",
+      "source_urls": [
+        "https://datalens.africa/careers"
+      ]
+    },
+    {
+      "id": "vuqeni",
+      "name": "Vuqeni AI",
+      "url": "https://vuqeni.com/careers",
+      "fallback_url": "https://vuqeni.com/",
+      "tagline": "A Kenyan physical-AI data company",
+      "bullets": [
+        "Data Annotator and Quality Reviewer roles in Nairobi",
+        "Field data capture roles involve Kenya travel",
+        "Several positions are full-time, not online microtasks"
+      ],
+      "narration": "Vuqeni AI is a Kenyan company working on data for robotics and physical AI. Its careers page lists roles including Data Annotator and Quality Reviewer in Nairobi, as well as Field Data Capture Lead and Field Capture Associate positions that involve travel in Kenya. It also lists an AI Skills Trainer and Operations Associate. This is different from a global click-and-earn website: several roles are full-time Nairobi jobs, and field capture can require travel to workplaces. The company describes a practical assessment as paid, but candidates should confirm the work location, whether the role is on-site or remote, the pay and the contract directly with the employer. See vuqeni dot com slash careers.",
+      "source_urls": [
+        "https://vuqeni.com/careers",
+        "https://vuqeni.com/"
+      ]
+    },
+    {
+      "id": "corpshore",
+      "name": "Corpshore Kenya",
+      "url": "https://www.corpshore.co.ke/careers/",
+      "fallback_url": "https://www.corpshore.co.ke/",
+      "tagline": "Remote-first AI and language roles",
+      "bullets": [
+        "Company page lists AI Data Annotation Specialist",
+        "Kenya and East African languages are named",
+        "Published pay range must be confirmed in an offer"
+      ],
+      "narration": "Corpshore Kenya is another lesser-known name advertising remote-first roles across the country. Its careers page lists an AI Data Annotation Specialist role for Kenya and neighbouring East African countries, with language requirements that include Swahili, Kikuyu, Luo, Kamba, Kalenjin and Somali. The company's page advertises a range of 28,000 to 52,000 Kenyan shillings for that role, and also lists AI document-processing work. Treat that as the employer's published range, not verified payment evidence or a guaranteed salary. Ask for the exact contract, whether the role is freelance or permanent, the payment schedule, and the project details before accepting. Use the company careers page, not messages from unofficial recruiters.",
+      "source_urls": [
+        "https://www.corpshore.co.ke/careers/"
+      ]
     },
     {
       "id": "welo",
@@ -45,173 +90,146 @@
       "fallback_url": "https://welocalize.com/",
       "tagline": "Swahili AI contributor network",
       "bullets": [
-        "Swahili and English language work: text, audio and AI evaluation",
-        "The listing names Nairobi, Kenya, but is a talent network",
-        "A match may lead to a project invitation, not guaranteed immediate work"
+        "Listing names Nairobi, Kenya, Tanzania and DR Congo",
+        "Possible annotation, evaluation and prompt work",
+        "Talent-pool application — not an immediate job"
       ],
-      "narration": "Welo Data, part of Welocalize, has been building a Swahili contributor network. The listing used for this guide names Nairobi, Kenya, as well as other locations in the region. Applicants need native or near-native Swahili and strong English. Possible work includes text and audio annotation, search, advertising and chatbot evaluation, and prompt creation. Important: this is a talent-network application, not an active job with an immediate start. If your profile matches a project, the scope, schedule and compensation are provided then. Official listing: jobs dot lever dot co slash weloglobal."
+      "narration": "Welo Data has a Swahili AI Trainers Network listing that names Nairobi, Kenya, Tanzania and the Democratic Republic of Congo. Applicants need native or near-native Swahili and English proficiency. Depending on future projects, work may include text or audio annotation, search and chatbot evaluation, and prompt creation. But read the notice carefully: this is a talent-community application, not an active job offer. Joining the network does not guarantee a project, hours or payment. The project scope and compensation are sent if a suitable assignment becomes available. Apply through the official Lever listing linked here.",
+      "source_urls": [
+        "https://jobs.lever.co/weloglobal/7caba656-ae7d-45d0-9d6f-25a041d869bb"
+      ]
     },
     {
-      "id": "oneforma",
-      "name": "OneForma",
-      "url": "https://www.oneforma.com/",
-      "fallback_url": "https://www.oneforma.com/",
-      "tagline": "Five types of project work",
+      "id": "productiveplayhouse",
+      "name": "Productive Playhouse",
+      "url": "https://www.productiveplayhouse.com/careers/",
+      "fallback_url": "https://www.productiveplayhouse.com/why-pph/",
+      "tagline": "Swahili language project contributor",
       "bullets": [
-        "Annotation, data collection, judging, transcription and translation",
-        "Build a language and skills profile, then apply to matching projects",
-        "Some projects require certification; payment methods vary by region"
+        "Current listing seeks advanced Kenyan Swahili fluency",
+        "Remote contract; freelancers outside the US can apply",
+        "Rates are project-based and confirmed per assignment"
       ],
-      "narration": "OneForma offers several project types, including annotation, data collection, judging, transcription and translation. Build a profile that accurately describes your languages, experience and subject areas, then find and apply to projects that match. Some projects require a certification test before you can start. Check the project's rate and acceptance rules before working. Payment methods depend on the region attached to your account, so check your payment settings for the options actually available to you. Official website: oneforma dot com."
+      "narration": "Productive Playhouse has a Swahili Language Project Contributor listing for remote contract work. The listing says freelancers based outside the United States can apply and asks for advanced Swahili, including Kenyan usage, idioms and cultural nuance, plus conversational English. Work can include transcription, translation, text annotation and AI training prompts or evaluations. Compensation is project-based and the exact rate is confirmed before each assignment; the listing does not give one fixed hourly rate. The company has its own careers portal, but this particular Swahili opportunity was surfaced through its LinkedIn job listing. Check that it is still accepting applications before applying.",
+      "source_urls": [
+        "https://www.productiveplayhouse.com/careers/",
+        "https://ke.linkedin.com/jobs/view/swahili-language-project-contributor-at-productive-playhouse-4502038611"
+      ]
     },
     {
       "id": "opentrain",
       "name": "OpenTrain AI",
-      "url": "https://opentrain.ai/",
-      "fallback_url": "https://opentrain.ai/",
-      "tagline": "Remote AI training work",
+      "url": "https://www.opentrain.ai/jobs/country/kenya/",
+      "fallback_url": "https://www.opentrain.ai/docs/payments/payout-country-availability/",
+      "tagline": "AI training roles • Kenya payout supported",
       "bullets": [
-        "Model evaluation, RLHF, annotation, coding and specialist review",
-        "Complete a profile, upload a résumé and apply to suitable roles",
-        "Kenya payout support does not mean every job accepts Kenya"
+        "Official payout list includes Kenya for local bank payouts",
+        "Every job has its own location and skills rules",
+        "A Kenya filter does not mean every listing accepts Kenya"
       ],
-      "narration": "OpenTrain lists remote AI training work such as model evaluation, reinforcement learning feedback, data annotation, coding and specialist review. Create a trainer profile, upload your résumé, set out your skills and availability, and apply to suitable opportunities. Some jobs may be entry-level, while specialist roles need relevant experience or credentials. Kenya appears on the bank-payout country list used for this research, but every job has separate location and eligibility rules. Read each job's terms before applying. Official website: opentrain dot ai."
+      "narration": "OpenTrain AI is a hiring marketplace for AI training and data-labeling contracts. Its official payout-country list, last updated on November 25, 2026, includes Kenya, which means Kenyan contributors can set up a local bank payout if their bank account and profile country match. But there is an important distinction: payout support is not the same as job eligibility. Each employer sets the countries accepted for each job, and the platform says to check the individual live listing. Use the Kenya jobs page to explore and read the complete location requirements before you apply. Never assume a role is open to you just because the page has a Kenya filter.",
+      "source_urls": [
+        "https://www.opentrain.ai/jobs/country/kenya/",
+        "https://www.opentrain.ai/docs/payments/payout-country-availability/"
+      ]
     },
     {
-      "id": "micro1",
-      "name": "micro1",
-      "url": "https://micro1.ai/experts",
-      "fallback_url": "https://micro1.ai/",
-      "tagline": "Expert AI projects",
+      "id": "perle",
+      "name": "Perle AI / Winnow",
+      "url": "https://www.perle.ai/solutions/winnow/",
+      "fallback_url": "https://winnow.perle.ai/",
+      "tagline": "Specialist language and audio projects",
       "bullets": [
-        "Projects in engineering, finance, healthcare, legal and other fields",
-        "Apply, then complete an AI interview or skill assessment",
-        "Certification does not guarantee placement or a steady project"
+        "A Swahili audio-transcription lead surfaced on Winnow",
+        "Role description asks for high-quality language expertise",
+        "Project volume and rate depend on assignment"
       ],
-      "narration": "micro1 offers remote projects in fields such as engineering, finance, healthcare, legal work and other specialist domains. Apply for an opportunity, then complete the AI interview or skill certification requested for that role. After certification, you may be considered for projects that match your background. Certification does not guarantee immediate placement or a steady stream of work. This platform is best suited to people who can demonstrate professional or subject-matter expertise. Official website: micro1 dot ai slash experts."
-    },
-    {
-      "id": "crowdgen",
-      "name": "Appen Experts and CrowdGen",
-      "url": "https://crowdgen.com/",
-      "fallback_url": "https://appen.com/",
-      "tagline": "AI data and expert projects",
-      "bullets": [
-        "Data collection, search and content evaluation, language and expert tasks",
-        "Use the official portal and keep one accurate account",
-        "Project qualification and payment options vary by country"
-      ],
-      "narration": "Appen Experts and CrowdGen offer project work such as data collection, search and content evaluation, language tasks and expert review. The contributor and expert portals have been changing, so use the official sites and follow their current instructions. Create one accurate account, complete your profile and apply to projects that fit your skills. Expect project-specific qualification steps and training. Payout methods vary by country and project and may include different electronic payment or bank options. Do not create multiple accounts or provide false location or identity details. Official websites: crowdgen dot com and appenexperts dot com."
-    },
-    {
-      "id": "rws",
-      "name": "RWS TrainAI Community",
-      "url": "https://community.rws.com/",
-      "fallback_url": "https://www.rws.com/ai/",
-      "tagline": "Rating, data and language tasks",
-      "bullets": [
-        "Online rating, annotation, search and ad evaluation, transcription and OCR",
-        "At least 18; projects may require tests and your own computer",
-        "Rates and payment options are project- and country-dependent"
-      ],
-      "narration": "The RWS TrainAI Community offers online rating, data collection, annotation, search and advertising evaluation, transcription and optical character recognition. Joining the community is free and does not require previous experience, although individual projects may require tests. You must be at least 18 years old. Suitable projects may be offered by email. Task rates and payment conditions should be shared before you begin, and payment options depend on country availability. You will need your own computer and a reliable internet connection. Official community: community dot rws dot com."
-    },
-    {
-      "id": "clickworker",
-      "name": "Clickworker",
-      "url": "https://www.clickworker.com/",
-      "fallback_url": "https://www.clickworker.com/",
-      "tagline": "Microtasks and digital work",
-      "bullets": [
-        "Writing, translation, research and data-processing tasks",
-        "Complete your profile and any task-specific assessments",
-        "Check registration and Payment Details for your country before working"
-      ],
-      "narration": "Clickworker offers microtasks such as writing, translation, research and data processing. Register, complete your profile and take any task-specific assessments. The tasks you see depend on your location, language and qualifications. Payment timing depends on reaching the payable minimum, completing required tax details and using an available payout method. Methods such as PayPal, Payoneer, AirTM, electronic wallets or bank transfer are not available in every country. Before you work, check whether registration is open for your location and inspect your Payment Details page. Official website: clickworker dot com."
-    },
-    {
-      "id": "telus",
-      "name": "TELUS Digital AI Community",
-      "url": "https://jobs.telusdigital.com/",
-      "fallback_url": "https://www.telusdigital.com/careers",
-      "tagline": "Country-specific evaluator roles",
-      "bullets": [
-        "Internet Assessor, Data Analyst, Media Search and Content Reviewer roles",
-        "Search by country and language; tests and checks may apply",
-        "Remote does not mean worldwide eligibility"
-      ],
-      "narration": "TELUS Digital's AI Community includes roles such as Internet Assessor, Online Data Analyst, Media Search Analyst and Content Reviewer. Search by country and language, and do not apply for a role outside its listed territory. Applications may include a résumé, language and critical-thinking tests, a role-specific assessment and compliance checks. Remote or part-time does not mean you can work from anywhere. Confirm that a current vacancy exists for your country before spending time on an assessment. Official careers website: jobs dot telusdigital dot com."
-    }
-  ],
-  "slides": [
-    {
-      "title": "10 REAL ONLINE WORK PLATFORMS IN 2026",
-      "subtitle": "What the work involves, how to apply, and what to verify before starting.",
-      "bullets": [
-        "Kenya + worldwide opportunities",
-        "Real official platform pages",
-        "Country, qualification and payout checks"
-      ],
-      "narration": "Welcome to Earning Online KE. Today we look at ten real platforms that offer online AI and data work in 2026: Jwuma, DataForce, Welo Data, OneForma, OpenTrain, micro1, Appen Experts, RWS TrainAI, Clickworker and TELUS Digital. For each one, we will look at the official website, the type of work, how to apply, and the checks to make before spending time on an application. Nothing here guarantees income or steady work. Eligibility, rates and payouts depend on your country, your language and your qualifications. Research and narration for this video were assisted by AI."
-    },
-    {
-      "title": "THREE STEPS BEFORE YOU GET PAID",
-      "subtitle": "Joining, qualifying and receiving paid tasks are different stages.",
-      "bullets": [
-        "1. Join a talent pool and complete your profile",
-        "2. Pass the assessment for a specific project",
-        "3. Complete accepted work and pass quality review",
-        "Never pay a recruiter or platform to unlock a job"
-      ],
-      "narration": "Before you sign up anywhere, understand the three stages. Joining a talent pool means your profile is on file. Qualifying means you passed a test or assessment for one specific project. Receiving paid tasks only happens after you accept work, complete it and it passes review. Check the exact country and language on each listing, confirm the payment method shown in your account, and never pay a recruiter or platform to unlock a job. Real platforms do not charge you to apply."
+      "narration": "Perle AI operates Winnow, a platform for finding and vetting specialist contributors. A Swahili audio-transcription opportunity surfaced through its job portal, with work involving accurate transcription, language nuance and quality review. The listing describes a screening interview and project-based compensation, but the volume of audio and the actual rate depend on the assignment. Treat this as a specialist opportunity rather than a guaranteed stream of tasks. Read the exact role description, check the application domain is winnow dot perle dot ai, and confirm the rate and contract in writing before accepting.",
+      "source_urls": [
+        "https://www.perle.ai/solutions/winnow/",
+        "https://winnow.perle.ai/jobs/889e1d99-107f-473d-b31d-274de4776d72",
+        "https://ke.linkedin.com/jobs/view/expert-audio-transcriber-swahili-at-perle-4411583024"
+      ]
     }
   ],
   "closing": [
     {
-      "title": "WHICH PLATFORM FITS YOUR SKILLS?",
-      "subtitle": "Use task type and entry requirements to narrow your search.",
+      "title": "DON'T WASTE TIME ON CLOSED OR PAUSED SIGN-UPS",
+      "subtitle": "Negative checks are part of good opportunity research",
       "bullets": [
-        "Language: Welo Data, RWS TrainAI, OneForma",
-        "Newer to online tasks: Jwuma, Clickworker, some RWS projects",
-        "Data collection: DataForce",
-        "Professional expertise: micro1, OpenTrain specialist roles, Appen Experts",
-        "Country-specific evaluator work: TELUS Digital"
+        "Mindrift says new registrations from Kenya are paused in Dec 2026",
+        "Saarve AI says applications are temporarily closed",
+        "InitLabel currently shows no open annotation-team roles"
       ],
-      "narration": "Here is how to match yourself to a platform. If your strength is language, look at Welo Data, RWS TrainAI and OneForma. If you are newer to online tasks, Jwuma, Clickworker and some RWS projects may have lower entry barriers, although they can still require tests. DataForce suits data collection and studies. If you have professional expertise, look at micro1, specialist roles on OpenTrain and Appen Experts. TELUS Digital is country-specific evaluator work, so check for a local vacancy first. None of these platforms guarantees earnings."
+      "narration": "A useful guide also tells you what not to apply for right now. Mindrift's own FAQ says new registrations are paused in Kenya as of December twenty twenty-six. Saarve AI's careers page says applications are temporarily closed. InitLabel's current careers page describes its Nairobi annotation training process but says there are no open roles in that team at present. These statuses can change, so check the official page again later. Do not use a VPN or a false country to bypass a location restriction, and never pay someone to unlock a platform account."
     },
     {
-      "title": "KENYA: VERIFY THESE DETAILS FIRST",
-      "subtitle": "Examples from country-specific listings; check the live terms before applying.",
+      "title": "BEFORE YOU APPLY: FIVE CHECKS",
+      "subtitle": "Protect your time, identity and money",
       "bullets": [
-        "Welo Data's Swahili listing named Nairobi, Kenya",
-        "DataForce Starlight listed Kenya; that specific project is complete",
-        "OpenTrain lists Kenya for bank payouts; job rules still vary",
-        "Clickworker: check registration and your Payment Details"
+        "Confirm the role is live and accepts your actual country",
+        "Separate paid jobs from talent pools and training courses",
+        "Get rate, currency, hours and approval rules in writing",
+        "Check payment method and any fees before starting",
+        "Never pay deposits, task-unlocking or recruitment fees"
       ],
-      "narration": "Let's make this Kenya-specific. Welo Data's Swahili talent-network listing specifically names Nairobi, Kenya, but remember this is a talent-network application, not an immediate job. DataForce's Starlight project page listed Kenya and gave project-specific compensation and payment options, and that project is now complete. OpenTrain lists Kenya for bank payouts, but every job has separate location rules. For Clickworker, check registration availability and the Payment Details page before you start work. For all the others, check the actual listing and your payment setup rather than relying on general claims. Availability and listings change often."
-    },
-    {
-      "title": "A SAFER APPLICATION ROUTINE",
-      "subtitle": "Five habits that reduce avoidable mistakes.",
-      "bullets": [
-        "Use only the official domain shown on each slide",
-        "Complete your profile honestly and use your real country",
-        "Read instructions and finish qualification tests carefully",
-        "Check rate, task volume, approval rules and payout terms first",
-        "Keep records of accepted tasks and project messages"
-      ],
-      "narration": "Before you apply to anything, run through this routine. First, use only the official domain linked on each slide, and be wary of copies. Second, complete your profile honestly, with your real country. Third, read every instruction and finish qualification tests carefully. Fourth, check the rate, expected task volume, approval rules and payout method before you start, not after. Fifth, keep records of accepted tasks and project correspondence, so you can resolve payment questions later."
+      "narration": "Before applying, use this checklist. First, confirm that the exact role is still open and explicitly accepts your actual country. Second, understand whether it is a paid job, a contractor project, a talent pool or only a training programme. Third, ask for the rate, currency, expected hours, quality standards and payment schedule in writing. Fourth, check that the payout method is available to you and understand withdrawal fees. Fifth, never pay a deposit, training fee or task-unlocking charge to get access to work. Keep copies of your application, contract and approved task records."
     },
     {
       "title": "SUBSCRIBE TO EARNING ONLINE KE",
-      "subtitle": "Practical online-work guides without guaranteed-income claims.",
+      "subtitle": "Practical, researched online-work opportunities",
       "bullets": [
-        "Choose one platform that matches your skills",
-        "Verify your country and payout method",
-        "Build your profile and apply consistently",
-        "Subscribe for more practical online-work guides"
+        "Choose roles that match your language and skills",
+        "Use official application links only",
+        "Check country and payout eligibility first",
+        "Subscribe for more Kenya-first online-work research"
       ],
-      "narration": "Thanks for watching. Here is your next step: choose one platform that fits your skills, check whether it accepts your country and shows a payout method you can use, build an honest profile and apply consistently, and keep records. Please subscribe to Earning Online KE for more practical online-work guides. Disclosure: AI assisted the research and narration for this video. No earnings are guaranteed, and nothing here is a promise of acceptance or steady work."
+      "narration": "Thanks for watching Earning Online KE. If a platform in this video fits your language or skills, start with its official link, read the actual role requirements and verify the payment terms before applying. A Kenyan location on one listing does not mean every project on that platform accepts Kenya. Subscribe for more research into lesser-known online-work platforms, AI jobs, remote work and digital opportunities. This video uses AI-assisted research and narration. Listings can close, pay is not guaranteed, and we are not affiliated with the platforms featured."
     }
-  ]
+  ],
+  "youtube": {
+    "title": "7 Lesser-Known AI Work Platforms & Remote Jobs in Kenya (2026)",
+    "description": "Looking for AI training jobs in Kenya, remote AI work, Swahili data annotation or lesser-known online job platforms? This Kenya-first guide checks 7 emerging or less-discussed AI work platforms and current role leads.\n\nRESEARCH CHECKED: 23 December 2026. Listings can change.\n\nPLATFORMS AND OPPORTUNITIES:\n1. DataLens Africa — remote, part-time Data Annotation Specialist listing names Kenya.\nhttps://datalens.africa/careers\n\n2. Vuqeni AI — Kenyan physical-AI data company with Nairobi annotation and QA roles plus Kenya field-capture work. Some roles are onsite or require travel.\nhttps://vuqeni.com/careers\n\n3. Corpshore Kenya — company-published remote AI Data Annotation Specialist and document-processing roles; verify the exact contract, rate and hiring details directly.\nhttps://www.corpshore.co.ke/careers/\n\n4. Welo Data — Swahili contributor network naming Nairobi/Kenya. This is a talent-pool application, NOT an immediate job offer.\nhttps://jobs.lever.co/weloglobal/7caba656-ae7d-45d0-9d6f-25a041d869bb\n\n5. Productive Playhouse — Swahili Language Project Contributor lead. The job listing describes remote contract work for freelancers outside the US; rates are confirmed per assignment.\nhttps://www.productiveplayhouse.com/careers/\nhttps://ke.linkedin.com/jobs/view/swahili-language-project-contributor-at-productive-playhouse-4502038611\n\n6. OpenTrain AI — official payout-country list includes Kenya, but every job has separate country requirements.\nhttps://www.opentrain.ai/jobs/country/kenya/\nhttps://www.opentrain.ai/docs/payments/payout-country-availability/\n\n7. Perle AI / Winnow — Swahili audio-transcription specialist lead. Confirm the current listing, rate and assignment volume.\nhttps://www.perle.ai/solutions/winnow/\nhttps://winnow.perle.ai/jobs/889e1d99-107f-473d-b31d-274de4776d72\n\nPLATFORMS TO RECHECK LATER:\nMindrift says new Kenyan registrations are paused in December 2026: https://mindrift.ai/faq\nSaarve AI says applications are temporarily closed: https://saarve-ai.com/careers\nInitLabel's current careers page says no open roles in its annotation team: https://www.initlabel.com/jobs\n\nWHY THIS TOPIC:\nTrendReport's 22 Dec 2026 work-from-home-jobs tracker estimated about 235,203 daily views across 124 videos it tracks for that topic, up 328% versus 29 days earlier. This is a third-party video-view estimate, not official YouTube search volume.\nhttps://trendreport.com/topic/work-from-home-jobs/\n\nKenya's labour-market report counted 98,309 remote vacancies across Q3 and Q4 of FY 2025/26. These are vacancy records, not a guarantee of current openings or beginner eligibility.\nhttps://www.labourmarket.go.ke/media/resources/REMOTE_REPORTS_FY_2025_2026__STLI_REPORT_with_TOC.pdf\n\nIMPORTANT:\nA job platform's Kenya filter or payout support does not mean every role accepts Kenyan applicants. Verify the specific role, location, rate, work volume, contract and payout method. Applications and training do not guarantee work or earnings. Never pay deposits or task-unlocking fees. We are not affiliated with the platforms featured.\n\nAI-assisted research and narration. No earnings are guaranteed.\n\nSubscribe to Earning Online KE: https://www.youtube.com/@workfromhomehiring?sub_confirmation=1\n\n#OnlineJobsKenya #AIJobs #WorkFromHome",
+    "tags": [
+      "online jobs Kenya",
+      "AI jobs Kenya",
+      "remote jobs Kenya",
+      "AI training jobs",
+      "data annotation Kenya",
+      "Swahili AI jobs",
+      "work from home Kenya",
+      "remote work Africa",
+      "AI data labeling",
+      "DataLens Africa",
+      "Vuqeni AI",
+      "Corpshore Kenya",
+      "Welo Data",
+      "OpenTrain AI",
+      "Productive Playhouse",
+      "Perle Winnow",
+      "Earning Online KE"
+    ],
+    "category": "27",
+    "playlist_id": "PLfexXtOS83HI",
+    "privacy": "private",
+    "made_for_kids": "no",
+    "altered_content": "no",
+    "sources": [
+      "https://datalens.africa/careers",
+      "https://vuqeni.com/careers",
+      "https://www.corpshore.co.ke/careers/",
+      "https://jobs.lever.co/weloglobal/7caba656-ae7d-45d0-9d6f-25a041d869bb",
+      "https://www.productiveplayhouse.com/careers/",
+      "https://ke.linkedin.com/jobs/view/swahili-language-project-contributor-at-productive-playhouse-4502038611",
+      "https://www.opentrain.ai/jobs/country/kenya/",
+      "https://www.opentrain.ai/docs/payments/payout-country-availability/",
+      "https://www.perle.ai/solutions/winnow/",
+      "https://winnow.perle.ai/jobs/889e1d99-107f-473d-b31d-274de4776d72",
+      "https://mindrift.ai/faq",
+      "https://saarve-ai.com/careers",
+      "https://www.initlabel.com/jobs",
+      "https://trendreport.com/topic/work-from-home-jobs/",
+      "https://www.labourmarket.go.ke/media/resources/REMOTE_REPORTS_FY_2025_2026__STLI_REPORT_with_TOC.pdf"
+    ]
+  }
 }
