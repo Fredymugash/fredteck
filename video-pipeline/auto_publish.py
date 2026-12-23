@@ -27,7 +27,7 @@ SCOPES = [
 ]
 OPENAI_URL = "https://api.openai.com/v1/responses"
 MODEL = os.getenv("OPENAI_MODEL", "gpt-6.2-sol")
-MIN_GAP_HOURS = 72
+MIN_GAP_HOURS = 70
 CHANNEL_URL = "https://www.youtube.com/@workfromhomehiring"
 
 def log(message):
