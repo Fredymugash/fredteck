@@ -48,7 +48,7 @@ Open https://github.com/Fredymugash/fredteck/settings/secrets/actions and add th
 - YOUTUBE_REFRESH_TOKEN — printed by authorize_youtube.py.
 
 Optional repository variables:
-- OPENAI_MODEL — defaults to gpt-6.2-sol.
+- OPENAI_MODEL — defaults to gpt-6.3-astra.
 - YOUTUBE_PLAYLIST_ID — playlist ID to receive new videos (the existing playlist ID is used in the episode schema).
 
 Do not commit client_secret.json, refresh tokens or API keys. Do not paste them into ChatGPT.
