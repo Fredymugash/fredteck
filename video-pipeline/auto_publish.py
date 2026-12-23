@@ -288,7 +288,14 @@ Performance: {json.dumps({'impressions':stat['impressions'],'ctr':stat['ctr'],'a
     updated = openai_json(prompt)
     title = str(updated.get("title", v["title"])).strip()[:95]
     description = str(updated.get("description", v["description"])).strip()[:4500]
-    tags = [str(t)[:30] for t in updated.get("tags", [])[:20]]
+    tags = []
+    tag_chars = 0
+    for raw_tag in updated.get("tags", [])[:30]:
+        tag = str(raw_tag).strip()[:30]
+        added = len(tag) + (1 if tags else 0)
+        if tag and tag_chars + added <= 480:
+            tags.append(tag)
+            tag_chars += added
     if not title or len(tags) == 0:
         raise RuntimeError("Metadata optimiser returned an incomplete response.")
     current = youtube.videos().list(part="snippet", id=v["id"]).execute().get("items", [])
@@ -346,11 +353,22 @@ def validate_plan(plan):
         raise RuntimeError("Research result is missing its opening or closing slides.")
     if len(plan.get("sites", [])) < 4:
         raise RuntimeError("Fewer than four researched opportunities were returned; refusing to publish a thin episode.")
-    for item in plan.get("sites", []):
+    seen_ids = set()
+    for index, item in enumerate(plan.get("sites", []), start=1):
         if not item.get("name") or not item.get("url") or not item.get("narration") or not item.get("source_urls"):
             raise RuntimeError("An opportunity is missing its name, URL, narration or source list.")
         if len(item.get("bullets", [])) < 2:
             raise RuntimeError(f"Opportunity slide is incomplete: {item.get('name')}")
+        generated_id = re.sub(r"[^a-z0-9]+", "-", str(item.get("id") or item["name"]).lower()).strip("-")[:28]
+        if not generated_id:
+            generated_id = f"site-{index}"
+        base_id = generated_id
+        suffix = 2
+        while generated_id in seen_ids:
+            generated_id = f"{base_id[:23]}-{suffix}"
+            suffix += 1
+        item["id"] = generated_id
+        seen_ids.add(generated_id)
     meta = plan.get("youtube", {})
     if not meta.get("title") or not meta.get("description") or not meta.get("tags"):
         raise RuntimeError("SEO title, description or tags are missing.")
@@ -447,7 +465,14 @@ def publish(youtube, plan):
         raise RuntimeError("Rendered MP4 is missing or unexpectedly small.")
     meta = plan["youtube"]
     title = str(meta["title"]).strip()[:95]
-    tags = [str(t)[:30] for t in meta.get("tags", [])[:20]]
+    tags = []
+    tag_chars = 0
+    for raw_tag in meta.get("tags", [])[:30]:
+        tag = str(raw_tag).strip()[:30]
+        added = len(tag) + (1 if tags else 0)
+        if tag and tag_chars + added <= 480:
+            tags.append(tag)
+            tag_chars += added
     body = {
         "snippet": {
             "title": title,
