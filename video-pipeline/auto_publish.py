@@ -294,8 +294,16 @@ Performance: {json.dumps({'impressions':stat['impressions'],'ctr':stat['ctr'],'a
     current = youtube.videos().list(part="snippet", id=v["id"]).execute().get("items", [])
     if not current:
         return
-    snippet = current[0]["snippet"]
-    snippet.update({"title": title, "description": description, "tags": tags})
+    old_snippet = current[0]["snippet"]
+    snippet = {
+        "title": title,
+        "description": description,
+        "tags": tags,
+        "categoryId": old_snippet.get("categoryId", "27"),
+    }
+    for optional_key in ("defaultLanguage", "defaultAudioLanguage"):
+        if old_snippet.get(optional_key):
+            snippet[optional_key] = old_snippet[optional_key]
     youtube.videos().update(part="snippet", body={"id": v["id"], "snippet": snippet}).execute()
     thumb = OUT / f"optimised-thumbnail-{v['id']}.jpg"
     make_thumbnail(title, thumb)
