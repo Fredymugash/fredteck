@@ -5,6 +5,9 @@ on:
     paths:
       - 'video-pipeline/**'
     branches: [main]
+concurrency:
+  group: earning-online-ke-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
   actions: write
