@@ -50,6 +50,68 @@ def overlay(src, title, subtitle, bullets, idx, total, url=None):
         d.text((75,H-52),url[:110],font=font(19),fill=(157,205,255))
     d.text((W-175,H-52),f"{idx:02d} / {total:02d}",font=font(20,True),fill="white")
     return im.convert("RGB")
+
+def make_visual_card(item, idx):
+    # Branded visual for non-website slides: navy gradient, dashboard illustration,
+    # and topic-specific accent labels. This avoids empty placeholder screens.
+    im=Image.new("RGB",(W,H))
+    pix=im.load()
+    top=(7,17,37); bottom=(15,43,68)
+    for y in range(H):
+        t=y/(H-1)
+        c=tuple(int(top[k]*(1-t)+bottom[k]*t) for k in range(3))
+        for x in range(W): pix[x,y]=c
+    d=ImageDraw.Draw(im,"RGBA")
+    # Subtle technical grid and decorative rings.
+    for x in range(0,W,80): d.line((x,0,x,H),fill=(66,115,151,22),width=1)
+    for y in range(0,H,80): d.line((0,y,W,y),fill=(66,115,151,22),width=1)
+    d.ellipse((1120,-300,2020,600),outline=(24,192,165,80),width=8)
+    d.ellipse((1230,-210,1910,470),outline=(255,203,72,70),width=5)
+    d.ellipse((-280,500,330,1110),outline=(36,155,173,60),width=8)
+    d.text((82,70),"EARNING ONLINE KE  /  2026 FIELD GUIDE",font=font(26,True),fill=(80,221,195,255))
+    title=item.get("title","Online work guide")
+    title_lines=wrap(d,title.upper(),font(66,True),760)
+    yy=190
+    for line in title_lines[:3]:
+        d.text((80,yy),line,font=font(66,True),fill=(255,218,92,255),stroke_width=1,stroke_fill=(8,20,40,255))
+        yy+=82
+    sub=item.get("subtitle","Practical platform and application guidance")
+    for line in wrap(d,sub,font(30),720)[:3]:
+        d.text((84,yy+16),line,font=font(30),fill=(225,237,246,255)); yy+=44
+    # Browser/dashboard illustration on the right.
+    x0,y0,x1,y1=1030,145,1810,670
+    d.rounded_rectangle((x0+16,y0+18,x1+16,y1+18),radius=32,fill=(0,0,0,90))
+    d.rounded_rectangle((x0,y0,x1,y1),radius=30,fill=(238,245,249,255),outline=(255,255,255,160),width=3)
+    d.rounded_rectangle((x0,y0,x1,y0+76),radius=30,fill=(24,43,65,255))
+    d.rectangle((x0,y0+42,x1,y0+76),fill=(24,43,65,255))
+    for j,col in enumerate([(255,104,104,255),(255,203,72,255),(40,205,162,255)]):
+        d.ellipse((x0+28+j*36,y0+25,x0+48+j*36,y0+45),fill=col)
+    d.rounded_rectangle((x0+180,y0+22,x1-36,y0+51),radius=12,fill=(255,255,255,28))
+    d.text((x0+44,y0+108),"YOUR NEXT ONLINE PROJECT",font=font(24,True),fill=(29,57,79,255))
+    # Three project cards.
+    labels=["PROFILE","QUALIFY","GET PAID"]
+    accents=[(24,177,151,255),(53,133,207,255),(231,170,43,255)]
+    for j in range(3):
+        bx=x0+38+j*238
+        d.rounded_rectangle((bx,y0+160,bx+210,y0+360),radius=20,fill=(255,255,255,255),outline=(202,216,226,255),width=2)
+        d.ellipse((bx+70,y0+183,bx+140,y0+253),fill=accents[j])
+        if j==0:
+            d.ellipse((bx+94,y0+198,bx+116,y0+220),fill=(255,255,255,255))
+            d.arc((bx+82,y0+215,bx+128,y0+250),180,360,fill=(255,255,255,255),width=7)
+        elif j==1:
+            d.line((bx+86,y0+220,bx+100,y0+235,bx+126,y0+199),fill=(255,255,255,255),width=9)
+        else:
+            d.text((bx+86,y0+194),"$",font=font(45,True),fill=(255,255,255,255))
+        d.text((bx+30,y0+272),labels[j],font=font(21,True),fill=(28,51,70,255))
+        d.rounded_rectangle((bx+28,y0+310,bx+182,y0+320),radius=5,fill=(190,207,218,255))
+        d.rounded_rectangle((bx+28,y0+333,bx+143,y0+343),radius=5,fill=(211,223,231,255))
+    d.rounded_rectangle((x0+38,y0+390,x1-38,y0+485),radius=18,fill=(224,239,241,255))
+    d.text((x0+70,y0+410),"CHECK THE COUNTRY  •  READ THE TERMS  •  APPLY SAFELY",font=font(20,True),fill=(23,95,100,255))
+    # Footer accent, separate from the lower-third caption overlay.
+    d.rounded_rectangle((82,620,480,670),radius=24,fill=(17,151,139,220))
+    d.text((108,630),"REAL SITES  /  PRACTICAL STEPS",font=font(20,True),fill=(255,255,255,255))
+    return im
+
 async def capture_pages(items):
     async with async_playwright() as p:
         browser=await p.chromium.launch()
@@ -104,9 +166,8 @@ async def main():
             url=item.get("captured_url",item["url"])
         else:
             title=item["title"]; subtitle=item["subtitle"]; bullets=item["bullets"]
-            src=OUT/"titlecard.jpg"
-            if not src.exists():
-                Image.new("RGB",(W,H),(10,20,40)).save(src)
+            src=OUT/f"titlecard_{i:02d}.jpg"
+            make_visual_card(item,i).save(src,quality=94)
             url=None
         frame=OUT/f"frame_{i:02d}.jpg"
         overlay(src,title,subtitle,bullets,i,len(all_items),url).save(frame,quality=92)
