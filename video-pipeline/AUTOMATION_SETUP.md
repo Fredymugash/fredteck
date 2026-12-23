@@ -4,7 +4,7 @@ This automation runs in GitHub Actions cloud runners; your PC does not need to b
 
 ## What it does
 
-- Checks daily at 07:00 Africa/Nairobi and publishes only when at least 72 hours have passed since the channel's latest upload.
+- Checks daily at 07:00 Africa/Nairobi and publishes only when at least 70 hours have passed since the channel's latest upload.
 - Samples recent Kenyan YouTube search results and the channel's own video/Analytics performance.
 - Uses OpenAI Responses with live web search to choose a fresh topic and research current opportunities.
 - Requires at least four opportunity pages to pass a live HTTPS/HTTP 2xx check. It refuses to publish a thin episode.
@@ -15,7 +15,7 @@ This automation runs in GitHub Actions cloud runners; your PC does not need to b
 - For an existing video with at least 500 reported impressions and CTR below 2.5%, it can update title/description/tags and generate a revised branded thumbnail. This is a conservative heuristic, not a promise of better performance.
 - Keeps output artifacts and source checks for 30 days.
 
-The 72-hour check uses the latest uploaded video on the channel, so a video uploaded manually also delays the next automated upload. The GitHub schedule is a daily 07:00 Nairobi check; actual start time can be delayed by GitHub queueing.
+The 70-hour check uses the latest uploaded video on the channel, so a video uploaded manually also delays the next automated upload. The GitHub schedule is a daily 07:00 Nairobi check; actual start time can be delayed by GitHub queueing.
 
 ## One-time setup still required
 
@@ -59,7 +59,7 @@ Open https://github.com/Fredymugash/fredteck/actions. Enable **Earning Online KE
 
 ## Important operating notes
 
-- Scheduled run: daily at 07:00 Africa/Nairobi; publication only when at least 72 hours have elapsed. GitHub can queue a scheduled run later than its cron time.
+- Scheduled run: daily at 07:00 Africa/Nairobi; publication only when at least 70 hours have elapsed. GitHub can queue a scheduled run later than its cron time.
 - YouTube public publishing is an automatic public action once the OAuth token is configured. There is no per-video approval step in this workflow.
 - Research must find at least four pages that respond successfully. Anti-bot pages, closed listings and country eligibility that is not explicitly stated may be excluded. If evidence is weak, the run fails rather than inventing an opportunity.
 - YouTube reach reports are delayed; the first Reporting API report can take up to 48 hours after the reporting job is created. Initial runs may show views/watch-time but not impressions/CTR.
