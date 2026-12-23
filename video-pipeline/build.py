@@ -142,7 +142,7 @@ def run(cmd):
 async def main():
     all_items=CFG["slides"]+CFG["sites"]+CFG["closing"]
     await capture_pages(CFG["sites"])
-    manifest=[]; srt=[]; offset=0.0
+    manifest=[]; srt=[]; chapter_titles=[]; offset=0.0
     # Create one narration audio segment per slide, using actual written script.
     for i,item in enumerate(all_items,1):
         audio=AUDIO/f"{i:02d}.mp3"
@@ -156,7 +156,7 @@ async def main():
             else: raise
         # Read actual audio duration.
         probe=subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(audio)],text=True)
-        duration=float(probe.strip())+0.5
+        duration=float(probe.strip())
         if item in CFG["sites"]:
             idx=CFG["sites"].index(item)+1
             title=f"{idx}. {item['name']}"
@@ -169,6 +169,7 @@ async def main():
             src=OUT/f"titlecard_{i:02d}.jpg"
             make_visual_card(item,i).save(src,quality=94)
             url=None
+        chapter_titles.append(title)
         frame=OUT/f"frame_{i:02d}.jpg"
         overlay(src,title,subtitle,bullets,i,len(all_items),url).save(frame,quality=92)
         manifest.append((frame,duration,audio))
@@ -191,13 +192,22 @@ async def main():
     for _,_,a in manifest: audios += ["-i",str(a)]
     inputs="".join([f"[{i+1}:a]" for i in range(len(manifest))])
     filtergraph=f"{inputs}concat=n={len(manifest)}:v=0:a=1[aout]"
-    cmd=["ffmpeg","-y","-f","concat","-safe","0","-i",str(concat),*audios,"-filter_complex",filtergraph,"-map","0:v:0","-map","[aout]","-r",str(CFG.get("fps",30)),"-c:v","libx264","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-movflags","+faststart",str(OUT/"earning-online-ke-2026.mp4")]
+    cmd=["ffmpeg","-y","-f","concat","-safe","0","-i",str(concat),*audios,"-filter_complex",filtergraph,"-map","0:v:0","-map","[aout]","-r",str(CFG.get("fps",30)),"-c:v","libx264","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",str(OUT/"earning-online-ke-2026.mp4")]
     run(cmd)
     # Thumbnail from the actual intro frame.
     Image.open(manifest[0][0]).resize((1280,720)).save(OUT/"thumbnail.jpg",quality=90)
     (OUT/"manifest.json").write_text(json.dumps({"voice":VOICE,"duration_seconds":offset,"slides":len(manifest),"screenshots":[{k:v for k,v in x.items() if k in ("id","name","captured_url","capture_warning")} for x in CFG["sites"]]},indent=2))
     if CFG.get("youtube"):
-        (OUT/"youtube_metadata.json").write_text(json.dumps(CFG["youtube"],indent=2,ensure_ascii=False))
+        meta=dict(CFG["youtube"])
+        chapter_rows=[]
+        chapter_time=0.0
+        for chapter_title,(_,chapter_duration,_) in zip(chapter_titles,manifest):
+            seconds=int(chapter_time)
+            chapter_rows.append(f"{seconds//3600}:{(seconds%3600)//60:02d}:{seconds%60:02d} {chapter_title}")
+            chapter_time+=chapter_duration
+        meta["description"]=meta["description"].rstrip()+"\\n\\nCHAPTERS:\\n"+"\\n".join(chapter_rows)
+        (OUT/"youtube_metadata.json").write_text(json.dumps(meta,indent=2,ensure_ascii=False))
+        (OUT/"chapters.txt").write_text("\\n".join(chapter_rows)+"\\n",encoding="utf-8")
     report=["# Research and verification notes", "", f"Research episode: {CFG.get('topic','')}", "Checked: 23 December 2026", "", "## Platform checks"]
     for item in CFG["sites"]:
         report.extend([f"### {item['name']}", item.get("tagline",""), item.get("narration",""), "Sources: "+", ".join(item.get("source_urls",[])), "Capture: "+item.get("captured_url","not recorded")])
