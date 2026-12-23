@@ -43,19 +43,19 @@ jobs:
       - name: Research, create, render, optimise and publish when due
         working-directory: video-pipeline
         env:
-          OPENAI_API_KEY: \${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: \${{ vars.OPENAI_MODEL }}
-          YOUTUBE_CLIENT_ID: \${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: \${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: \${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          YOUTUBE_PLAYLIST_ID: \${{ vars.YOUTUBE_PLAYLIST_ID }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_PLAYLIST_ID: ${{ vars.YOUTUBE_PLAYLIST_ID }}
         run: python auto_publish.py
 
       - name: Keep the MP4, thumbnail, source checks and reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: earning-online-ke-automation-\${{ github.run_number }}
+          name: earning-online-ke-automation-${{ github.run_number }}
           path: video-pipeline/output/
           retention-days: 30
           if-no-files-found: ignore
