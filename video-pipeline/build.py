@@ -205,14 +205,14 @@ async def main():
             seconds=int(chapter_time)
             chapter_rows.append(f"{seconds//3600}:{(seconds%3600)//60:02d}:{seconds%60:02d} {chapter_title}")
             chapter_time+=chapter_duration
-        meta["description"]=meta["description"].rstrip()+"\\n\\nCHAPTERS:\\n"+"\\n".join(chapter_rows)
+        meta["description"]=meta["description"].rstrip()+"\n\nCHAPTERS:\n"+"\n".join(chapter_rows)
         (OUT/"youtube_metadata.json").write_text(json.dumps(meta,indent=2,ensure_ascii=False))
-        (OUT/"chapters.txt").write_text("\\n".join(chapter_rows)+"\\n",encoding="utf-8")
+        (OUT/"chapters.txt").write_text("\n".join(chapter_rows)+"\n",encoding="utf-8")
     report=["# Research and verification notes", "", f"Research episode: {CFG.get('topic','')}", "Checked: 23 December 2026", "", "## Platform checks"]
     for item in CFG["sites"]:
         report.extend([f"### {item['name']}", item.get("tagline",""), item.get("narration",""), "Sources: "+", ".join(item.get("source_urls",[])), "Capture: "+item.get("captured_url","not recorded")])
         if item.get("capture_warning"): report.append("Screenshot note: "+item["capture_warning"])
         report.append("")
-    (OUT/"research-notes.md").write_text("\\n".join(report),encoding="utf-8")
+    (OUT/"research-notes.md").write_text("\n".join(report),encoding="utf-8")
     print(json.dumps({"video":str(OUT/"earning-online-ke-2026.mp4"),"thumbnail":str(OUT/"thumbnail.jpg"),"captions":str(OUT/"video.srt"),"metadata":str(OUT/"youtube_metadata.json"),"research_notes":str(OUT/"research-notes.md"),"duration_seconds":offset,"slides":len(manifest),"voice":VOICE}))
 if __name__=="__main__": asyncio.run(main())
