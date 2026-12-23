@@ -196,5 +196,13 @@ async def main():
     # Thumbnail from the actual intro frame.
     Image.open(manifest[0][0]).resize((1280,720)).save(OUT/"thumbnail.jpg",quality=90)
     (OUT/"manifest.json").write_text(json.dumps({"voice":VOICE,"duration_seconds":offset,"slides":len(manifest),"screenshots":[{k:v for k,v in x.items() if k in ("id","name","captured_url","capture_warning")} for x in CFG["sites"]]},indent=2))
-    print(json.dumps({"video":str(OUT/"earning-online-ke-2026.mp4"),"thumbnail":str(OUT/"thumbnail.jpg"),"captions":str(OUT/"video.srt"),"duration_seconds":offset,"slides":len(manifest),"voice":VOICE}))
+    if CFG.get("youtube"):
+        (OUT/"youtube_metadata.json").write_text(json.dumps(CFG["youtube"],indent=2,ensure_ascii=False))
+    report=["# Research and verification notes", "", f"Research episode: {CFG.get('topic','')}", "Checked: 23 December 2026", "", "## Platform checks"]
+    for item in CFG["sites"]:
+        report.extend([f"### {item['name']}", item.get("tagline",""), item.get("narration",""), "Sources: "+", ".join(item.get("source_urls",[])), "Capture: "+item.get("captured_url","not recorded")])
+        if item.get("capture_warning"): report.append("Screenshot note: "+item["capture_warning"])
+        report.append("")
+    (OUT/"research-notes.md").write_text("\\n".join(report),encoding="utf-8")
+    print(json.dumps({"video":str(OUT/"earning-online-ke-2026.mp4"),"thumbnail":str(OUT/"thumbnail.jpg"),"captions":str(OUT/"video.srt"),"metadata":str(OUT/"youtube_metadata.json"),"research_notes":str(OUT/"research-notes.md"),"duration_seconds":offset,"slides":len(manifest),"voice":VOICE}))
 if __name__=="__main__": asyncio.run(main())
